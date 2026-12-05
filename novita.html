@@ -52,6 +52,14 @@
       font-size:.95rem;
     }
 
+
+    .event-feature{border:1px solid #d9e3ed;border-left:6px solid #1a4e8a;background:linear-gradient(135deg,#fff,#f4f8fd)}
+    .event-feature .event-date{display:inline-block;background:#e8f0fa;color:#163c6b;border-radius:8px;padding:8px 12px;font-weight:700;margin:4px 0 10px}
+    .event-feature .event-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+    .event-feature .btn-secondary{display:inline-block;padding:10px 18px;margin-top:12px;border:1px solid #1a4e8a;color:#1a4e8a;text-decoration:none;border-radius:6px;font-weight:700}
+    .event-feature .btn-secondary:hover{background:#eef4fb}
+    .event-feature .contact-line{margin:8px 0 0;color:#374151}
+
   </style>
 </head>
 <body>
@@ -68,6 +76,7 @@
 
     <section class="card">
       <h2>Open Day di Medicina Estetica</h2>
+      <h3>Cosa prevede l’Open Day</h3>
       <p>Giornate dedicate al trattamento con filler, botulino e fili di trazione e di biorivitalizzazione per il viso. Verrà proposto e spiegato in sede il trattamento migliore da farsi, con prodotti certificati ed a prezzi molto vantaggiosi per la presenza di Product Specialists. Dato il numero limitato dei posti è opportuno che chi è interessato a questa promozione e vuole maggiori delucidazioni su costi ed altro faccia richiesta tramite email.</p>
       <div class="sime-box">
         <img src="logo-sime-socio-aderente-2026.jpg" alt="Socio aderente SIME 2026">
@@ -81,32 +90,53 @@
 
     </section>
 
-    <article class="card">
-      <h2>Open Day di Medicina Estetica a Siena</h2>
-      <p><strong>Sede:</strong> Centro Medico EquoCenter, via Montarioso 9, Belverde – Siena</p>
-      <p><strong>Data:</strong> 7 Novembre 2025, dalle ore 15 alle 18 – Open Day dedicato all'Estetica del Viso</p>
-      <div class="status-done">✔ <strong>Evento concluso</strong><br>7 Novembre 2025 – EquoCenter Siena</div>
-      <a href="open%20day%20medicina%20estetica%20siena.pdf" target="_blank" class="btn">Visualizza la Locandina Completa (PDF)</a>
-      <p><em>Clicca il pulsante per vedere la locandina completa in formato PDF.</em></p>
-      <div class="status-new"><strong>Nuovo Open Day previsto ad OTTOBRE 2026 a Siena</strong><br>Seguiranno aggiornamenti e data sempre nella sezione Novità.</div>
+
+    <!-- Eventi in ordine cronologico inverso: dal più recente al più vecchio -->
+    <article class="card event-feature" id="open-day-medis">
+      <h2>Open Day di Medicina Estetica – Viso e corpo</h2>
+      <p class="event-date">15 gennaio 2027 dalle ore 14 alle 19 · Medis Medical Beauty, Siena</p>
+      <div class="status-new"><strong>EVENTO APERTO – PRENOTAZIONI IN CORSO</strong><br>Evento in programma. Su prenotazione; orario da concordare.</div>
+      <p>Una giornata dedicata alla medicina estetica del viso e del corpo.</p>
+      <p><strong>Valutazione medica personalizzata</strong><br>Ascolto delle esigenze e analisi delle caratteristiche individuali.</p>
+      <p><strong>Proposta di trattamento</strong><br>Indicazioni e percorso concordato e programmato sulla base della valutazione .</p>
+      <p><strong>Possibilità di eseguire il trattamento</strong><br>Nella stessa giornata, quando clinicamente indicato, previo consenso e secondo disponibilità.</p>
+      <p><strong>Sede:</strong> Medis Medical Beauty, Strada Massetana Romana 44, Siena.</p>
+      <div class="event-actions">
+        <a href="pdf/open-day-medis-15-gennaio-2027.pdf" target="_blank" rel="noopener" class="btn">Visualizza la locandina (PDF)</a>
+        <a href="tel:+393515629186" class="btn-secondary">Contatta il Dott. Piane</a>
+      </div>
+      <p class="contact-line">Prenotazioni: cellulare 351 562 9186 · Medis 0577 1440196</p>
     </article>
 
     <article class="card">
       <h2>Open Day di Medicina Estetica a Marlia – Capannori (Lucca)</h2>
       <p><strong>Sede:</strong> Studi Medici Marlia, viale Europa 313/V – Marlia, Capannori (Lucca)</p>
-      <p><strong>Data:</strong> Open Day dedicato all'Estetica del Viso</p>
-      <div class="status-done">✔ <strong>Evento concluso</strong><br>27 Novembre 2025 – Studi Medici Marlia</div>
-      <p><em>Clicca il pulsante per vedere la locandina completa in formato PDF.</em></p>
-      <a href="open%20day%20medicina%20estetica%20lucca.pdf" target="_blank" class="btn">Visualizza la Locandina Completa (PDF)</a>
-      <div class="status-new"><strong>Nuovo Open Day il 16 Aprile 2026 dalle ore 10 alle ore 16 a Marlia</strong></div>
-      <div class="status-done">✔ <strong>Evento concluso</strong><br>16 Aprile 2026 – Studi Medici Marlia</div>
+      <p><strong>Data:</strong> 16 aprile 2026, dalle ore 10 alle ore 16</p>
+      <div class="status-done">✔ <strong>Evento concluso</strong><br>16 aprile 2026 – Studi Medici Marlia</div>
+      <a href="open%20day%20medicina%20estetica%20lucca.pdf" target="_blank" rel="noopener" class="btn">Visualizza la locandina (PDF)</a>
     </article>
 
     <article class="card">
       <h2>XX Convegno di Vestibologia Pratica a Lucca</h2>
-      <p><strong>Data:</strong> 6 Dicembre 2025</p>
-      <p><a href="https://www.partnergraf.it/schedaCorso.php?t=e&id=479" target="_blank">Premi per questa pagina</a></p>
+      <p><strong>Data:</strong> 6 dicembre 2025</p>
+      <p><a href="https://www.partnergraf.it/schedaCorso.php?t=e&id=479" target="_blank" rel="noopener">Pagina del convegno</a></p>
       <div class="status-done">✔ <strong>Evento concluso</strong><br>6 dicembre 2025 – Lucca, Grand Hotel Guinigi</div>
+    </article>
+
+    <article class="card">
+      <h2>Open Day di Medicina Estetica a Marlia – Capannori (Lucca)</h2>
+      <p><strong>Sede:</strong> Studi Medici Marlia, viale Europa 313/V – Marlia, Capannori (Lucca)</p>
+      <p><strong>Data:</strong> 27 novembre 2025</p>
+      <div class="status-done">✔ <strong>Evento concluso</strong><br>27 novembre 2025 – Studi Medici Marlia</div>
+      <a href="open%20day%20medicina%20estetica%20lucca.pdf" target="_blank" rel="noopener" class="btn">Visualizza la locandina (PDF)</a>
+    </article>
+
+    <article class="card">
+      <h2>Open Day di Medicina Estetica a Siena</h2>
+      <p><strong>Sede:</strong> Centro Medico EquoCenter, via Montarioso 9, Belverde – Siena</p>
+      <p><strong>Data:</strong> 7 novembre 2025, dalle ore 15 alle 18 – Open Day dedicato all'Estetica del Viso</p>
+      <div class="status-done">✔ <strong>Evento concluso</strong><br>7 novembre 2025 – EquoCenter Siena</div>
+      <a href="open%20day%20medicina%20estetica%20siena.pdf" target="_blank" rel="noopener" class="btn">Visualizza la locandina (PDF)</a>
     </article>
 
     <article class="card institutional">
@@ -116,10 +146,7 @@
       <p>L'iniziativa ha finalità di orientamento e potenziamento nell'ambito delle discipline biomediche e mira ad avvicinare gli studenti alla conoscenza della medicina, delle professioni sanitarie e della pratica clinica specialistica.</p>
       <p>L'incontro ha riguardato aspetti della medicina specialistica e dell'otorinolaringoiatria, con particolare attenzione al percorso formativo del medico, all'attività clinica e chirurgica e all'evoluzione delle moderne tecniche diagnostiche e terapeutiche.</p>
       <p><strong>Anno scolastico:</strong> 2025-2026<br><strong>Durata:</strong> 1 incontro di 2 ore<br><strong>Classi:</strong> 5SC – 5SE<br><strong>Sede:</strong> Liceo Scientifico Statale “Antonio Vallisneri”, Lucca</p>
-      <div class="status-done">
-        ✔ <strong>Evento concluso</strong><br>
-        Attività didattica svolta nell'ambito del progetto nazionale “Biologia con Curvatura Biomedica”
-      </div>
+      <div class="status-done">✔ <strong>Attività conclusa</strong><br>Incontro svolto nell'ambito del progetto nazionale “Biologia con Curvatura Biomedica”.</div>
     </article>
 
     <p><a href="mailto:rm.piane@yahoo.com?subject=Iscrizione%20Evento" class="btn">Iscriviti / Contattami via Email</a></p>

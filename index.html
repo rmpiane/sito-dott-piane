@@ -85,6 +85,23 @@
 .btn:hover {
   background:#163c6b;
 }
+
+    /* Pulsante evento Open Day nella scheda Medis */
+    .medis-event-link{
+      display:inline-flex;align-items:center;gap:8px;
+      margin:0 0 12px;padding:9px 18px;border-radius:999px;
+      background:#1a4e8a;color:#fff!important;font-weight:800;
+      letter-spacing:.08em;text-decoration:none!important;
+      box-shadow:0 4px 14px rgba(26,78,138,.22);
+      animation:medisEventPulse 1.8s ease-in-out infinite;
+    }
+    .medis-event-link:hover{background:#163e6b;transform:translateY(-1px)}
+    @keyframes medisEventPulse{
+      0%,100%{box-shadow:0 0 0 0 rgba(26,78,138,.28)}
+      50%{box-shadow:0 0 0 7px rgba(26,78,138,0)}
+    }
+    @media(prefers-reduced-motion:reduce){.medis-event-link{animation:none}}
+
   </style>
 
 <script type="application/ld+json">
@@ -164,6 +181,7 @@
       </article>
 
       <article class="place">
+        <a class="medis-event-link" href="novita.html#open-day-medis" aria-label="Scopri l'Open Day di Medicina Estetica del 15 gennaio 2027">EVENTO</a>
         <h3>SIENA – Medis Medical Beauty</h3>
         <div class="badges">
           <span class="badge">Medicina Estetica</span>
